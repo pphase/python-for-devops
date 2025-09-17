@@ -1,7 +1,3 @@
-"""TODO: Complete Day7 Lists Dicts.Py"""
-
-def main():
-    pass
-
-if __name__ == '__main__':
-    main()
+servers = {"web1": "192.168.1.10", "db1": "192.168.1.20"}
+for name, ip in servers.items():
+    print(f"{name} -> {ip}")

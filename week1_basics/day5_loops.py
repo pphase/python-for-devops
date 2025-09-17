@@ -1,7 +1,3 @@
-"""TODO: Complete Day5 Loops.Py"""
-
-def main():
-    pass
-
-if __name__ == '__main__':
-    main()
+servers = ["server1", "server2", "server3"]
+for s in servers:
+    print(f"Connecting to {s}...")

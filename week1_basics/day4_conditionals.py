@@ -1,7 +1,5 @@
-"""TODO: Complete Day4 Conditionals.Py"""
-
-def main():
-    pass
-
-if __name__ == '__main__':
-    main()
+load = 85
+if load > 80:
+    print("Warning: High server load!")
+else:
+    print("Load normal.")

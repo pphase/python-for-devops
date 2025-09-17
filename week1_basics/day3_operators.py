@@ -1,7 +1,3 @@
-"""TODO: Complete Day3 Operators.Py"""
-
-def main():
-    pass
-
-if __name__ == '__main__':
-    main()
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
+print(f"Sum: {a + b}")

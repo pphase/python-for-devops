@@ -1,7 +1,5 @@
-"""TODO: Complete Day6 Functions.Py"""
+def check_disk_usage():
+    usage = 70
+    return usage
 
-def main():
-    pass
-
-if __name__ == '__main__':
-    main()
+print(f"Disk usage: {check_disk_usage()}%")
